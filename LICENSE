@@ -1,14 +1,4 @@
-Copyright (c) 2026 Tobias (GitHub: RaptorSDS) - https://github.com/RaptorSDS/Luckfox-Lyra-LyraPlus-Armbian
+Copyright (c) 2026 Tobias Baumann (https://github.com/RaptorSDS/Luckfox-Lyra-LyraPlus-Armbian)
 
-This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International
-License (CC BY-NC 4.0).
-Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
-Summary: https://creativecommons.org/licenses/by-nc/4.0/
-
-Attribution: "Tobias (RaptorSDS) - https://github.com/RaptorSDS/Luckfox-Lyra-LyraPlus-Armbian"
-
-DE: Teilen und Bearbeiten erlaubt, nur mit Nennung des Erstellers und nur für nicht-kommerzielle
-Zwecke. Rechtsverbindlicher deutscher Lizenztext: https://creativecommons.org/licenses/by-nc/4.0/legalcode.de
-
-Armbian (https://github.com/armbian/build), the Linux kernel and the firmware mentioned in the guide
-are not part of this repository and keep their own licenses (mostly GPL-2.0).
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+To view a copy of this license, visit https://creativecommons.org/licenses/by-nc/4.0/

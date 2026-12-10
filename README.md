@@ -54,6 +54,7 @@ https://www.amazon.de/dp/B0FKGFQC9H
 _______________________________________________
 License / Lizenz
 
-Copyright (c) 2026 Tobias (RaptorSDS). This guide is licensed under CC BY-NC 4.0 (see LICENSE):
+Copyright (c) 2026 Tobias Baumann (RaptorSDS). This guide is licensed under CC BY-NC 4.0 (see LICENSE):
 share and adapt with credit to the author, noncommercial use only.
 Diese Anleitung steht unter CC BY-NC 4.0: Weitergabe und Bearbeitung mit Namensnennung, nur nicht-kommerziell.
+Armbian, the Linux kernel and the firmware are not part of this repository and keep their own licenses.
